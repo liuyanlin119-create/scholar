@@ -1,0 +1,101 @@
+schol_id,University,Major,Level,Language,Tuition Covered,Accomodation covered?,Living Expense Covered?,Tuition fees to pay,Original Tuition fee,Start_Month,Start_Year,Accomodation_To_Pay,Accomodation_duration,Expense_To_Pay,Expense_duration
+1,Shanghai University of Traditional Chinese Medicine,Summer School (TCM),Non-Degree,English,7500,0,0,0,7500,Jun,2020,9750,MONTH,1000,MONTH
+2,Changchun University of Science and Technology,Preparatory Program of Humanities Direction(Path A),Non-Degree,Chinese,10000,0,0,10000,20000,Sep,2019,1500,MONTH,1500,MONTH
+3,Changchun University of Science and Technology,Preparatory Program of Business Direction(Path A),Non-Degree,Chinese,10000,0,0,10000,20000,Sep,2019,1500,MONTH,1500,MONTH
+4,Changchun University of Science and Technology,Preparatory Program of Science and Engineering Direction(Path A),Non-Degree,Chinese,10000,0,0,10000,20000,Sep,2019,1500,MONTH,1500,MONTH
+5,Qingdao University,Long-term Chinese Language Program,Non-Degree,Chinese,7000,1,1,0,7000,Sep,2019,0,YEAR,0,MONTH
+6,Qingdao University,Long-term Chinese Language Program,Non-Degree,Chinese,14000,1,1,0,14000,Sep,2019,0,YEAR,0,MONTH
+7,"The Sino-British College, University of Shanghai for Science and Technology",International Foundation in Business,Non-Degree,English,80000,0,0,40000,120000,Sep,2019,24000,YEAR,2700,MONTH
+8,"The Sino-British College, University of Shanghai for Science and Technology",International Foundation in Engineering,Non-Degree,English,80000,0,0,40000,120000,Sep,2019,24000,YEAR,2700,MONTH
+9,"The Sino-British College, University of Shanghai for Science and Technology",International Foundation in Business,Non-Degree,English,80000,0,0,60000,140000,Sep,2019,24000,YEAR,2700,MONTH
+10,"The Sino-British College, University of Shanghai for Science and Technology",International Foundation in Engineering,Non-Degree,English,80000,0,0,60000,140000,Sep,2019,24000,YEAR,2700,MONTH
+11,"The Sino-British College, University of Shanghai for Science and Technology",International Foundation in Engineering,Non-Degree,English,80000,0,0,60000,140000,Sep,2019,24000,YEAR,2700,MONTH
+12,"The Sino-British College, University of Shanghai for Science and Technology",International Foundation in Business,Non-Degree,English,80000,0,0,60000,140000,Sep,2019,24000,YEAR,2700,MONTH
+13,Zhengzhou University of Light Industry,Chinese Language Program,Non-Degree,Chinese,7500,0,0,1500,9000,Sep,2019,1000,MONTH,1500,MONTH
+14,Zhengzhou University of Light Industry,Chinese Language Program,Non-Degree,Chinese,7500,0,0,1500,9000,Sep,2019,1000,MONTH,1500,MONTH
+15,Beijing Chinese Language and Culture College,Chinese Language Class,Non-Degree,Chinese,3000,0,0,14700,17700,Sep,2019,1700,MONTH,1000,MONTH
+16,Beijing Chinese Language and Culture College,Chinese Language Class,Non-Degree,Chinese,3000,0,0,5100,8100,Sep,2019,1700,MONTH,1000,MONTH
+17,Ningbo University,Chinese Language Program,Non-Degree,Chinese,6000,0,0,10000,16000,Sep,2019,750,MONTH,1000,MONTH
+18,Changchun University of Technology,Long-Term Chinese Training Program,Non-Degree,Chinese,5000,0,0,5000,10000,Mar,2020,2500,YEAR,1000,MONTH
+19,Shandong Polytechnic College,Chinese and Culture Program,Non-Degree,Chinese,6000,0,0,2000,8000,Sep,2019,3000,YEAR,1500,MONTH
+20,China University of Petroleum - Beijing,(Top 300 Program) Management Science and Engineering,Non-Degree,English,25000,1,1,0,25000,Sep,2019,0,YEAR,0,MONTH
+21,China University of Petroleum - Beijing,(Top 300 Program)Geological Resources and Geological Engineering,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+22,China University of Petroleum - Beijing,(Top 300 Program)Geological Resources and Geological Engineering,Non-Degree,English,25000,1,1,0,25000,Feb,2020,0,YEAR,0,MONTH
+23,China University of Petroleum - Beijing,(Top 300 Program)Geological Resources and Geological Engineering,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+24,China University of Petroleum - Beijing,(Top 300 Program)Geological Resources and Geological Engineering,Non-Degree,English,25000,1,1,0,25000,Sep,2019,0,YEAR,0,MONTH
+25,Changchun University of Technology,Long-Term Chinese Training Program,Non-Degree,Chinese,5000,0,0,5000,10000,Sep,2019,2500,YEAR,1000,MONTH
+26,Changchun University of Technology,Long-Term Chinese Training Program,Non-Degree,Chinese,5000,0,0,5000,10000,Sep,2019,2500,YEAR,1000,MONTH
+27,Beijing Film Academy,"""Belt and Road"" Photography Program",Non-Degree,English,46000,0,0,0,46000,Sep,2019,2400,MONTH,2200,MONTH
+28,Zhejiang A & F University,Chinese Language Program,Non-Degree,Chinese,6000,0,0,8400,14400,Sep,2019,360,MONTH,1000,MONTH
+29,Zhejiang A & F University,Chinese Language Program,Non-Degree,Chinese,3000,0,0,3600,6600,Sep,2019,360,MONTH,1000,MONTH
+30,China University of Petroleum - Beijing,(Top 300 Program)Geology,Non-Degree,English,25000,1,1,0,25000,Sep,2019,0,YEAR,0,MONTH
+31,China University of Petroleum - Beijing,(Top 300 Program)Petroleum and Natural Gas Engineering,Non-Degree,English,25000,1,1,0,25000,Feb,2020,0,YEAR,0,MONTH
+32,China University of Petroleum - Beijing,(Top 300 Program)Finance,Non-Degree,English,25000,1,1,0,25000,Sep,2019,0,YEAR,0,MONTH
+33,Tianjin International Chinese College,Preparatory Education,Non-Degree,Chinese,4000,0,0,10000,14000,Sep,2019,2000,MONTH,1500,MONTH
+34,Nanchang University,Chinese Language Program,Non-Degree,Chinese,6500,1,0,6500,13000,Sep,2019,0,YEAR,1500,MONTH
+35,China University of Petroleum - Beijing,(Top 300 Program)Geophysics,Non-Degree,English,25000,1,1,0,25000,Sep,2019,0,YEAR,0,MONTH
+36,China University of Petroleum - Beijing,(Top 300 Program)Chemical Engineering and Technology,Non-Degree,English,25000,1,1,0,25000,Sep,2019,0,YEAR,0,MONTH
+37,China University of Petroleum - Beijing,(Top 300 Program)Industrial Economics,Non-Degree,English,25000,1,1,0,25000,Sep,2019,0,YEAR,0,MONTH
+38,China University of Petroleum - Beijing,(Top 300 Program)Petroleum and Natural Gas Engineering,Non-Degree,English,25000,1,1,0,25000,Sep,2019,0,YEAR,0,MONTH
+39,China University of Petroleum - Beijing,(Top 300 Program) Management Science and Engineering,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+40,China University of Petroleum - Beijing,(Top 300 Program)Finance,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+41,China University of Petroleum - Beijing,(Top 300 Program)Geology,Non-Degree,English,12500,1,1,0,12500,Sep,2019,0,YEAR,0,MONTH
+42,China University of Petroleum - Beijing,(Top 300 Program)Geophysics,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+43,China University of Petroleum - Beijing,(Top 300 Program)Chemical Engineering and Technology,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+44,China University of Petroleum - Beijing,(Top 300 Program)Petroleum and Natural Gas Engineering,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+45,China University of Petroleum - Beijing,(Top 300 Program) Management Science and Engineering,Non-Degree,English,25000,1,1,0,25000,Feb,2020,0,YEAR,0,MONTH
+46,China University of Petroleum - Beijing,(Top 300 Program)Industrial Economics,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+47,China University of Petroleum - Beijing,(Top 300 Program)Finance,Non-Degree,English,25000,1,1,0,25000,Feb,2020,0,YEAR,0,MONTH
+48,Changzhou Institute of Technology,Long-term Program for Chinese Language Study,Non-Degree,Chinese,0,1,0,24000,24000,Sep,2019,4000,YEAR,1500,MONTH
+49,Changzhou Institute of Technology,Long-term Program for Chinese Language Study,Non-Degree,Chinese,0,1,0,24000,24000,Sep,2019,4000,YEAR,1500,MONTH
+50,China University of Petroleum - Beijing,(Top 300 Program)Geophysics,Non-Degree,English,25000,1,1,0,25000,Feb,2020,0,YEAR,0,MONTH
+51,China University of Petroleum - Beijing,(Top 300 Program)Finance,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+52,China University of Petroleum - Beijing,(Top 300 Program)Industrial Economics,Non-Degree,English,25000,1,1,0,25000,Feb,2020,0,YEAR,0,MONTH
+53,China University of Petroleum - Beijing,(Top 300 Program)Chemical Engineering and Technology,Non-Degree,English,25000,1,1,0,25000,Feb,2020,0,YEAR,0,MONTH
+54,China University of Petroleum - Beijing,(Top 300 Program)Geology,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+55,China University of Petroleum - Beijing,(Top 300 Program)Chemical Engineering and Technology,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+56,China University of Petroleum - Beijing,(Top 300 Program)Geophysics,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+57,China University of Petroleum - Beijing,(Top 300 Program)Petroleum and Natural Gas Engineering,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+58,China University of Petroleum - Beijing,(Top 300 Program)Industrial Economics,Non-Degree,English,12500,1,1,0,12500,Feb,2020,0,YEAR,0,MONTH
+59,China University of Petroleum - Beijing,Chinese Language Program,Non-Degree,Chinese,21000,1,1,0,21000,Sep,2019,0,YEAR,0,MONTH
+60,China University of Petroleum - Beijing,Chinese Language Program,Non-Degree,Chinese,10500,1,1,0,10500,Sep,2019,0,YEAR,0,MONTH
+61,China University of Petroleum - Beijing,(Top 300 Program)Geology,Non-Degree,English,25000,1,1,0,25000,Feb,2020,0,YEAR,0,MONTH
+62,Xi'an International Studies University,Long-term Chinese Language Program,Non-Degree,Chinese,10000,0,0,4600,14600,Sep,2019,1800,YEAR,1500,MONTH
+63,Changchun University of Science and Technology,International Economics and Trade,Bachelor,English,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+64,Changchun University of Science and Technology,Visual Communication Design,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+65,Changchun University of Science and Technology,Social work,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+66,Changchun University of Science and Technology,Law,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+67,Changchun University of Science and Technology,Product Design,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+68,Changchun University of Science and Technology,Environmental Design,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+69,Changchun University of Science and Technology,Chinese Language & Literature,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+70,Changchun University of Science and Technology,Advertising,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+71,Changchun University of Science and Technology,Accounting,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+72,Changchun University of Science and Technology,Information Management and Information System,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+73,Changchun University of Science and Technology,Financial Management,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+74,Changchun University of Science and Technology,Marketing,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+75,Changchun University of Science and Technology,Business Administration,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+76,Changchun University of Science and Technology,Economics,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+77,Changchun University of Science and Technology,Financial Engineering,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+78,Changchun University of Science and Technology,International Economics &Trade,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+79,Changchun University of Science and Technology,Biotechnology,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+80,Changchun University of Science and Technology,Bioengineering,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+81,Changchun University of Science and Technology,Biomedical Engineering,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+82,Changchun University of Science and Technology,Applied Chemistry,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+83,Changchun University of Science and Technology,Chemical Engineering and Technology,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+84,Changchun University of Science and Technology,New Energy Materials and Devices,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+85,Changchun University of Science and Technology,Functional Materials,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+86,Changchun University of Science and Technology,Material Chemistry,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+87,Changchun University of Science and Technology,Inorganic Nonmetal Materials Engineering,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+88,Changchun University of Science and Technology,Software Engineering,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+89,Changchun University of Science and Technology,Computer Science and Technology,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+90,Changchun University of Science and Technology,Automation,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+91,Changchun University of Science and Technology,Electrical Engineering and Automation,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+92,Changchun University of Science and Technology,Telecommunications Engineering,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+93,Changchun University of Science and Technology,Optoelectronic Information Science and Engineering,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+94,Changchun University of Science and Technology,Measurement Control Technology and Instrument,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+95,Changchun University of Science and Technology,Mechatronic Engineering,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+96,Changchun University of Science and Technology,Electronics  and Information Engineering,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+97,Changchun University of Science and Technology,Electronic Information Science and Technology,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+98,Changchun University of Science and Technology,Microelectronics Science and Engineering,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+99,Changchun University of Science and Technology,Electronic Science and Technology,Bachelor,Chinese,5550,0,0,12950,18500,Sep,2019,4800,TERM,1750,MONTH
+100,China University of Geosciences (Wuhan),Television Broadcasting Science,Bachelor,Chinese,15200,0,0,6800,22000,Sep,2019,700,MONTH,1000,MONTH
